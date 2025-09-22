@@ -1,0 +1,13 @@
+body{
+    background-color: rgb(255, 255, 255);
+    padding: 5rem;
+}
+.titulo{
+   text-align: center;
+   border-style: solid;
+   color: #006cf8;
+    margin: 2rem;
+}
+h2{
+    color: #006cf8;
+}
